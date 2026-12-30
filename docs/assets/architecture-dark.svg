@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 460" width="1120" height="460" role="img" aria-label="OpenEval Studio Architecture">
+  <defs>
+    <filter id="card-shadow" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.06" />
+    </filter>
+    <marker id="arrow-end-coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#FB923C" />
+    </marker>
+    <marker id="arrow-start-coral" viewBox="0 0 10 10" refX="1.5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 9 1.5 L 1 5 L 9 8.5 z" fill="#FB923C" />
+    </marker>
+    <marker id="arrow-end-indigo" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#818CF8" />
+    </marker>
+    <marker id="arrow-start-indigo" viewBox="0 0 10 10" refX="1.5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 9 1.5 L 1 5 L 9 8.5 z" fill="#818CF8" />
+    </marker>
+    <marker id="arrow-end-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748B" />
+    </marker>
+    <marker id="arrow-end-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#34D399" />
+    </marker>
+  </defs>
+  
+  <rect x="1" y="1" width="1118" height="458" rx="14" fill="#0D1117" stroke="#21262D" stroke-width="1.2" />
+
+  <!-- Clients Container -->
+  <rect x="24" y="24" width="232" height="412" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.2" />
+  <text x="40" y="48" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" font-weight="700" letter-spacing="0.6" fill="#8B949E">CLIENTS</text>
+
+  <!-- AWS EC2 Container -->
+  <rect x="336" y="24" width="568" height="412" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.2" />
+  <text x="356" y="48" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" font-weight="700" letter-spacing="0.6" fill="#8B949E">AWS EC2 · DOCKER COMPOSE (openeval-net)</text>
+
+  <!-- FastAPI + React 19 Inner Container -->
+  <rect x="496" y="66" width="212" height="332" rx="10" fill="#121720" stroke="#30363D" stroke-width="1" />
+  <text x="510" y="84" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="10.5" font-weight="700" letter-spacing="0.4" fill="#8B949E">FastAPI + React 19</text>
+
+  <g ><rect x="40" y="82" width="200" height="124" rx="10" fill="#1C2128" stroke="#30363D" stroke-width="1.2" /><rect x="40" y="83" width="4" height="122" rx="2" fill="#FB923C" />
+        <g><rect x="56" y="94" width="98" height="20" rx="5" fill="rgba(251, 146, 60, 0.14)" /><text x="105.0" y="107.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#FB923C">PRE-EXEC HOOK</text></g>
+        <text x="56" y="132" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13.5" font-weight="700" fill="#F0F6FC">Coding Agents + Hooks</text>
+        <text x="56" y="152" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#8B949E">Antigravity · Claude Code</text>
+        <text x="56" y="168" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#8B949E">Cursor · Codex · OpenCode</text>
+        <text x="56" y="191" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="10" font-weight="600" fill="#6E7681">Fail-closed circuit breaker</text>
+        </g>
+  <g ><rect x="40" y="256" width="200" height="124" rx="10" fill="#1C2128" stroke="#30363D" stroke-width="1.2" /><rect x="40" y="257" width="4" height="122" rx="2" fill="#818CF8" />
+        <g><rect x="56" y="268" width="66" height="20" rx="5" fill="rgba(129, 140, 248, 0.14)" /><text x="89.0" y="281.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#818CF8">WEB APP</text></g>
+        <text x="56" y="306" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13.5" font-weight="700" fill="#F0F6FC">Browser</text>
+        <text x="56" y="326" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#8B949E">Eval IDE &amp; /demo Workspace</text>
+        <text x="56" y="343" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#8B949E">Live SSE · Runs · Judges</text>
+        </g>
+  <g ><rect x="356" y="174" width="116" height="112" rx="10" fill="#1C2128" stroke="#30363D" stroke-width="1.2" /><rect x="356" y="175" width="4" height="110" rx="2" fill="#94A3B8" />
+        <text x="414" y="210" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14" font-weight="700" fill="#F0F6FC">Caddy 2</text>
+        <text x="414" y="229" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#8B949E">Reverse Proxy</text>
+        <g><rect x="372" y="246" width="84" height="20" rx="5" fill="rgba(148, 163, 184, 0.14)" /><text x="414.0" y="259.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#94A3B8">HTTPS / TLS</text></g>
+        </g>
+  <g ><rect x="510" y="96" width="184" height="126" rx="10" fill="#1C2128" stroke="#30363D" stroke-width="1.2" /><rect x="510" y="97" width="4" height="124" rx="2" fill="#FB923C" />
+        <text x="526" y="122" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13.5" font-weight="700" fill="#F0F6FC">Policy Gateway</text>
+        <text x="526" y="145" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#8B949E">Tier 1 · AST + 67 Regex</text>
+        <text x="526" y="164" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#8B949E">Tier 1.5 · gemini-decision-1</text>
+        <text x="526" y="183" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#8B949E">Tier 3 · Async Deep Review</text>
+        <g><rect x="526" y="194" width="108" height="18" rx="5" fill="rgba(251, 146, 60, 0.14)" /><text x="580.0" y="207.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#FB923C">SYNC / ASYNC</text></g>
+        </g>
+  <g ><rect x="510" y="254" width="184" height="126" rx="10" fill="#1C2128" stroke="#30363D" stroke-width="1.2" /><rect x="510" y="255" width="4" height="124" rx="2" fill="#818CF8" />
+        <text x="526" y="280" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13.5" font-weight="700" fill="#F0F6FC">Eval &amp; Judge Engine</text>
+        <text x="526" y="303" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#8B949E">UK AISI Inspect AI</text>
+        <text x="526" y="322" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#8B949E">20 Tasks + 10 Benchmarks</text>
+        <text x="526" y="341" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#8B949E">11 LLM-as-Judge Monitors</text>
+        <g><rect x="526" y="352" width="92" height="18" rx="5" fill="rgba(129, 140, 248, 0.14)" /><text x="572.0" y="365.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#818CF8">SSE STREAM</text></g>
+        </g>
+  <g ><rect x="736" y="96" width="152" height="126" rx="10" fill="#1C2128" stroke="#30363D" stroke-width="1.2" /><rect x="736" y="97" width="4" height="124" rx="2" fill="#34D399" />
+        <text x="750" y="122" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12.5" font-weight="700" fill="#F0F6FC">Postgres 16 + Redis 7</text>
+        <text x="750" y="145" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#8B949E">Logs · Runs · SSE</text>
+        <text x="750" y="164" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#8B949E">Rate Limiter</text>
+        <g><rect x="750" y="186" width="118" height="20" rx="5" fill="rgba(52, 211, 153, 0.14)" /><text x="809.0" y="199.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#34D399">S3 Nightly Backups</text></g>
+        </g>
+  <g ><rect x="736" y="254" width="152" height="126" rx="10" fill="#1C2128" stroke="#30363D" stroke-width="1.2" /><rect x="736" y="255" width="4" height="124" rx="2" fill="#94A3B8" />
+        <text x="750" y="282" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12.5" font-weight="700" fill="#F0F6FC">Isolated Sandboxes</text>
+        <text x="750" y="306" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#8B949E">Docker Eval Runners</text>
+        <text x="750" y="326" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#8B949E">docker-socket-proxy</text>
+        <g><rect x="750" y="344" width="96" height="20" rx="5" fill="rgba(148, 163, 184, 0.14)" /><text x="798.0" y="357.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#94A3B8">ISOLATED NET</text></g>
+        </g>
+  <g ><rect x="936" y="156" width="160" height="148" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1.2" stroke-dasharray="5 4" />
+        <g><rect x="952" y="168" width="68" height="20" rx="5" fill="rgba(148, 163, 184, 0.14)" /><text x="986.0" y="181.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.4" fill="#94A3B8">EXTERNAL</text></g>
+        <text x="952" y="204" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13.5" font-weight="700" fill="#F0F6FC">External LLM APIs</text>
+        <text x="952" y="225" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#8B949E">Gemini Decision API</text>
+        <text x="952" y="243" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#8B949E">Google GenAI · LiteLLM</text>
+        <text x="952" y="261" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#8B949E">OpenCode Go</text>
+        <text x="952" y="285" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="10" font-weight="600" fill="#6E7681">Triage · Judges · Evals</text>
+        </g>
+  
+  <!-- Agents <-> Caddy 2 -->
+  <path d="M 244 144 L 326 144 Q 336 144 336 154 L 336 200 Q 336 210 346 210 L 352 210"
+        fill="none" stroke="#FB923C" stroke-width="1.8"
+        marker-start="url(#arrow-start-coral)" marker-end="url(#arrow-end-coral)" />
+  <g><rect x="249.0" y="134.0" width="94" height="20" rx="10" fill="#0D1117" stroke="#FB923C" stroke-width="1" /><text x="296" y="147.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#FB923C">ALLOW / BLOCK</text></g>
+
+  <!-- Browser <-> Caddy 2 -->
+  <path d="M 244 318 L 326 318 Q 336 318 336 308 L 336 260 Q 336 250 346 250 L 352 250"
+        fill="none" stroke="#818CF8" stroke-width="1.8"
+        marker-start="url(#arrow-start-indigo)" marker-end="url(#arrow-end-indigo)" />
+  <g><rect x="254.0" y="308.0" width="84" height="20" rx="10" fill="#0D1117" stroke="#818CF8" stroke-width="1" /><text x="296" y="321.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#818CF8">HTTPS / SSE</text></g>
+
+  <!-- Caddy 2 -> Policy Gateway -->
+  <path d="M 472 222 L 478 222 Q 484 222 484 214 L 484 167 Q 484 159 492 159 L 506 159"
+        fill="none" stroke="#64748B" stroke-width="1.6" marker-end="url(#arrow-end-slate)" />
+
+  <!-- Caddy 2 -> Eval & Judge Engine -->
+  <path d="M 472 238 L 478 238 Q 484 238 484 246 L 484 309 Q 484 317 492 317 L 506 317"
+        fill="none" stroke="#64748B" stroke-width="1.6" marker-end="url(#arrow-end-slate)" />
+
+  <!-- Policy Gateway -> Postgres + Redis -->
+  <path d="M 694 159 L 732 159"
+        fill="none" stroke="#34D399" stroke-width="1.6" marker-end="url(#arrow-end-emerald)" />
+
+  <!-- Eval & Judge Engine -> Postgres + Redis -->
+  <path d="M 694 292 L 710 292 Q 718 292 718 284 L 718 203 Q 718 195 726 195 L 732 195"
+        fill="none" stroke="#34D399" stroke-width="1.6" marker-end="url(#arrow-end-emerald)" />
+
+  <!-- Eval & Judge Engine -> Isolated Sandboxes -->
+  <path d="M 694 332 L 732 332"
+        fill="none" stroke="#64748B" stroke-width="1.6" marker-end="url(#arrow-end-slate)" />
+
+  <!-- Policy Gateway ..> External LLM APIs (top channel, clear of container titles) -->
+  <path d="M 664 96 L 664 52 Q 664 44 672 44 L 1008 44 Q 1016 44 1016 52 L 1016 152"
+        fill="none" stroke="#FB923C" stroke-width="1.5" stroke-dasharray="5 4"
+        marker-end="url(#arrow-end-coral)" />
+  <g><rect x="775.0" y="34.0" width="122" height="20" rx="10" fill="#161B22" stroke="#FB923C" stroke-width="1" /><text x="836" y="47.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#FB923C">Decision API · T3</text></g>
+
+  <!-- Eval & Judge Engine ..> External LLM APIs (bottom channel) -->
+  <path d="M 602 380 L 602 406 Q 602 414 610 414 L 1008 414 Q 1016 414 1016 406 L 1016 308"
+        fill="none" stroke="#818CF8" stroke-width="1.5" stroke-dasharray="5 4"
+        marker-end="url(#arrow-end-indigo)" />
+  <g><rect x="745.0" y="404.0" width="134" height="20" rx="10" fill="#161B22" stroke="#818CF8" stroke-width="1" /><text x="812" y="417.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#818CF8">Benchmarks &amp; Judges</text></g>
+
+</svg>
